@@ -1,0 +1,31 @@
+{
+  "commission_tiers": {
+    "tier_1_threshold": 10000,
+    "tier_1_rate": 0.15,
+    "tier_2_threshold": 20000,
+    "tier_2_rate": 0.20
+  },
+  "tax_tiers": {
+    "tier_1_threshold": 10000,
+    "tier_1_rate": 0.15,
+    "tier_2_threshold": 20000,
+    "tier_2_rate": 0.20
+  },
+  "validation": {
+    "allowed_groups": [1, 2, 3],
+    "email_regex": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$",
+    "min_sales_amount": 0,
+    "max_sales_amount": 999999
+  },
+  "api": {
+    "backend_url": "http://localhost:8000",
+    "frontend_url": "http://localhost:3000"
+  },
+  "retry": {
+    "max_attempts": 3,
+    "timeout_ms": 5000
+  },
+  "network": {
+    "check_interval_ms": 20000
+  }
+}

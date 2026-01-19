@@ -1,0 +1,4 @@
+name,email,position,group,sales_commission,reimbursement,ot
+John Doe,john.doe@company.com,Senior Sales Rep,1,2500,150,5
+Jane Smith,jane.smith@company.com,Sales Manager,2,5000,200,10
+Bob Johnson,bob.johnson@company.com,Sales Rep,1,1500,100,0
